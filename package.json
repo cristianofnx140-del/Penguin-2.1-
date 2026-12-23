@@ -1,0 +1,14 @@
+{
+  "name": "penguin-2-1-bot",
+  "version": "2.1.0",
+  "description": "Penguin 2.1 - Bot de WhatsApp com Menus e Jogos",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.8",
+    "express": "^4.19.2",
+    "pino": "^9.0.0"
+  }
+}
